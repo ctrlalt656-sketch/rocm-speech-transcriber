@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocm-speech-transcriber"
+version = "0.1.0"
+description = "Low-Latency Real-Time Automatic Speech Recognition & Speaker Diarization Engine on AMD ROCm"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["torch>=2.0.0", "numpy>=1.24.0"]
